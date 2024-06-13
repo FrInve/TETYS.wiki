@@ -6,13 +6,14 @@
 
 With TETYS, we stand by the importance of defining the target in a UX project to create a product that satisfies specific real needs. Because of its importance -since the very beginning of our User research- we believe it is essential to elaborate a definition of the target that is clear, precise, and that corresponds to the objective of our project. 
 
-Defining the target is so important because the User research outcomes fully depend on it; it completely shapes the direction of the project and consequently, the final outputs. Thanks to the information gained from the initial brief, the development of the first prototype made by the developers’ team, and the research about the State of the Art, the target audience was defined in the following way:
+Defining the target is important because the User research outcomes fully depend on it, completely shaping the direction of the project. 
+Thanks to the information gained from an initial brief and research about the State of the Art, the target audience was defined in the following way.
 
-```
-The target age of TETYS goes from 18 to 65 +, and the typical user can be described as 
+---
+The target age of TETYS goes from 18 to 65 +, and the typical user can be described as:
 
-“*a person that needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents, and its trends, in the minor time possible*”.
-```
+*“a person that needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents, and its trends, in the minor time possible”*
+---
 
 # Interviews
 
