@@ -1,8 +1,8 @@
 # Target definition 
 
-> *In the world of user experience (UX) design, creating a compelling and effective case study involves a careful understanding of the target audience. The term “**target audience**” refers to a specific **group of individuals or customers who are seeking solutions that align with the offerings of your product or service**. To create a UX case study that resonates with your audience and delivers exceptional results, it’s crucial to follow a systematic approach to defining your target audience.*
+> *"In the world of user experience (UX) design, creating a compelling and effective case study involves a careful understanding of the target audience. The term “**target audience**” refers to a specific **group of individuals or customers who are seeking solutions that align with the offerings of your product or service**. To create a UX case study that resonates with your audience and delivers exceptional results, it’s crucial to follow a systematic approach to defining your target audience."*
 
-&mdash; From "[Defining the Target Audience for a Successful UX Case Study](https://bootcamp.uxdesign.cc/defining-the-target-audience-for-a-successful-ux-case-study-8420aa317166)", Aug 8th, 2023.
+&mdash; From **Ehsan Jamalzadeh**. "[Defining the Target Audience for a Successful UX Case Study](https://bootcamp.uxdesign.cc/defining-the-target-audience-for-a-successful-ux-case-study-8420aa317166)", Aug 8th, 2023.
 
 With TETYS, we stand by the importance of defining the target in a UX project to create a product that satisfies specific real needs. Because of its importance -since the very beginning of our User research- we believe it is essential to elaborate a definition of the target that is clear, precise, and that corresponds to the objective of our project. 
 
@@ -11,12 +11,20 @@ Thanks to the information gained from an initial brief and research about the St
 
 The target age of TETYS goes from 18 to 65 +, and the typical user can be described as:
 
-> *“a person that needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents, and its trends, in the minor time possible”*
+> a person that needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents, and its trends, in the minor time possible
 
 
 # Interviews
 
-To proceed with the User research, the interviews are a fundamental step to create empathy for the users and to gain a deep understanding of what they need from the service. As a matter of fact, “User interviews are often conducted during the exploration phase of a design project, before a clear concept has been defined or before a major redesign. You can perform user interviews at the beginning of a project in order to obtain a better understanding of your potential users and various aspects of their everyday lives that are of interest to your project.” (Mortensen, D. (2020, July 25). Pros and Cons of Conducting User Interviews. Interaction Design Foundation – IxDF). Interviews are a very powerful tool because they are a direct connection to the users’ experiences and perceptions, so it is very important to formulate them in the right way to gain as much information as it is possible. As Junie Zhou, Co-founder of Sundial, said: “ To find ideas, find problems. To find problems, talk to people”. In fact, it is right to say that “user interviews really shine during discovery, when you still don’t really know exactly the problem you’re trying to solve or how.” (n.d. User Interviews for UX Research. User Interviews). 
+> “*User interviews are often conducted during the exploration phase of a design project, before a clear concept has been defined or before a major redesign. You can perform user interviews at the beginning of a project in order to obtain a better understanding of your potential users and various aspects of their everyday lives that are of interest to your project.*” 
+
+&mdash; From **Ditte Hvas Mortensen**. "[Pros and Cons of Conducting User Interviews. Interaction Design Foundation – IxDF](https://www.interaction-design.org/literature/article/pros-and-cons-of-conducting-user-interviews), July 25th, 2020.
+
+Interviews are a fundamental step to create empathy for the users and to gain a deep understanding of what they need from the service.
+Interviews are a direct connection to the users’ experiences and perceptions, thus it is important to formulate them in the right way to gain as much information as it is possible. 
+
+As Junie Zhou, Co-founder of Sundial, said: “To find ideas, find problems. To find problems, talk to people”. In fact, it is right to say that “user interviews really shine during discovery, when you still don’t really know exactly the problem you’re trying to solve or how.” (n.d. User Interviews for UX Research. User Interviews). 
+
 So, after the definition of the target audience, 14 subjects were carefully selected to answers some questions about their personal experiences with research tools.  The interviewees were 4 students, 5 researchers, and 5 professionals, respectively. The interviews were based on 11 questions, and they were sent by email. After the interviewees answered with written texts in Italian, a translation into English was made. The purpose of the Interview was to comprehend the explicit and non-explicit needs of the target users in order to implement a digital product that could be effective, useful and innovative. After a brief description of the project and its structure, the interviews were structured in the following way.
 
 ## Demographic and identifying information
