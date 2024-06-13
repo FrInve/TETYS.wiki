@@ -11,56 +11,55 @@ Thanks to the information gained from an initial brief and research about the St
 
 The target age of TETYS goes from 18 to 65 +, and the typical user can be described as:
 
-> a person that needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents, and its trends, in the minor time possible
+> a person who needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents and their trends, in the shortest time possible
 
 
 # Interviews
 
 > “*User interviews are often conducted during the exploration phase of a design project, before a clear concept has been defined or before a major redesign. You can perform user interviews at the beginning of a project in order to obtain a better understanding of your potential users and various aspects of their everyday lives that are of interest to your project.*” 
 
-&mdash; From **Ditte Hvas Mortensen**. "[Pros and Cons of Conducting User Interviews. Interaction Design Foundation – IxDF](https://www.interaction-design.org/literature/article/pros-and-cons-of-conducting-user-interviews), July 25th, 2020.
+&mdash; From **Ditte Hvas Mortensen**. "[Pros and Cons of Conducting User Interviews](https://www.interaction-design.org/literature/article/pros-and-cons-of-conducting-user-interviews)" (Interaction Design Foundation – IxDF), July 25th, 2020.
 
 Interviews are a fundamental step to create empathy for the users and to gain a deep understanding of what they need from the service.
-Interviews are a direct connection to the users’ experiences and perceptions, thus it is important to formulate them in the right way to gain as much information as it is possible. 
+They are a direct connection to the users’ experiences and perceptions, thus it is important to formulate them in the right way to gain as much information as it is possible. 
 
-As Junie Zhou, Co-founder of Sundial, said: “To find ideas, find problems. To find problems, talk to people”. In fact, it is right to say that “user interviews really shine during discovery, when you still don’t really know exactly the problem you’re trying to solve or how.” (n.d. User Interviews for UX Research. User Interviews). 
+> "*To find ideas, find problems. To find problems, talk to people”. In fact, it is right to say that “user interviews really shine during discovery, when you still don’t really know exactly the problem you’re trying to solve or how.*"
 
-So, after the definition of the target audience, 14 subjects were carefully selected to answers some questions about their personal experiences with research tools.  The interviewees were 4 students, 5 researchers, and 5 professionals, respectively. The interviews were based on 11 questions, and they were sent by email. After the interviewees answered with written texts in Italian, a translation into English was made. The purpose of the Interview was to comprehend the explicit and non-explicit needs of the target users in order to implement a digital product that could be effective, useful and innovative. After a brief description of the project and its structure, the interviews were structured in the following way.
+&mdash; From **Junie Zhou**, Co-founder of Sundial (n.d. User Interviews for UX Research. User Interviews). 
 
-## Demographic and identifying information
+For TETYS, 14 subjects were carefully selected to answer selected questions about their personal experiences with research tools. The interviewees were 4 students, 5 researchers, and 5 professionals, respectively. The interviews were based on 11 questions, sent by email to each of them. 
+The interviewees answered with written texts in Italian; a translation into English was made. Our purpose was to comprehend the explicit and non-explicit needs of the target users so as to implement a digital product that is effective, useful, and innovative. After being administered a brief description of the project and its structure, the interviews were structured in the following way.
 
-Age and gender: 
-Level of technological mastery on a scale of 1 to 5:
-- Google Chrome: 
-- Safari: 
-- Yahoo: 
-- Microsoft Bing: 
-- YouTube: 
-Education level: 
-Profession: 
-
-## Time
-
-How often do you need to search for specific information on a broad topic? 
-Do you usually do this for professional or educational purposes? Why? 
-How long does it usually take you to get the information you need?
-
-## Last Experience
-
-Describe the last time you needed to get as much information as possible on a very broad topic. 
-What were the websites/tools you consulted? 
-Was the result of the search satisfactory? 
-
-## About the research process
-
-Do you usually consult the same websites or do you change them each time? 
-Is the information accurate? If the answer is no, what is missing? 
-Are there any filters you would like to apply during your search? If yes, which ones?
-
-## Type of experience
-
-During the search, is the website experience important to you? 
-What features do you consider essential in a website for the experience to be enjoyable?
+| \*\*Demographic and identifying information\*\*                                                 |
+| ----------------------------------------------------------------------------------------------- |
+| Age and gender:                                                                                 |
+| Level of technological mastery on a scale of 1 to 5:                                            |
+| \- Google Chrome:                                                                               |
+| \- Safari:                                                                                      |
+| \- Yahoo:                                                                                       |
+| \- Microsoft Bing:                                                                              |
+| \- YouTube:                                                                                     |
+| Education level:                                                                                |
+| Profession:                                                                                     |
+|                                                                                                 |
+| \*\*Time\*\*                                                                                    |
+| How often do you need to search for specific information on a broad topic?                      |
+| Do you usually do this for professional or educational purposes? Why?                           |
+| How long does it usually take you to get the information you need?                              |
+|                                                                                                 |
+| \*\*Last Experience\*\*                                                                         |
+| Describe the last time you needed to get as much information as possible on a very broad topic. |
+| What were the websites/tools you consulted?                                                     |
+| Was the result of the search satisfactory?                                                      |
+|                                                                                                 |
+| \*\*About the research process\*\*                                                              |
+| Do you usually consult the same websites or do you change them each time?                       |
+| Is the information accurate? If the answer is no, what is missing?                              |
+| Are there any filters you would like to apply during your search? If yes, which ones?           |
+|                                                                                                 |
+| \*\*Type of experience\*\*                                                                      |
+| During the search, is the website experience important to you?                                  |
+| What features do you consider essential in a website for the experience to be enjoyable?        |
 
 The answers given by the interviewees were very resourceful and for each category, the most significant ones were selected to later define the key findings of the phase. Some of the most interesting citations are reported below.
 
