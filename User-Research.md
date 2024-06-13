@@ -9,11 +9,10 @@ With TETYS, we stand by the importance of defining the target in a UX project to
 Defining the target is important because the User research outcomes fully depend on it, completely shaping the direction of the project. 
 Thanks to the information gained from an initial brief and research about the State of the Art, the target audience was defined in the following way.
 
----
 The target age of TETYS goes from 18 to 65 +, and the typical user can be described as:
 
-*“a person that needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents, and its trends, in the minor time possible”*
----
+> *“a person that needs to conduct research for professional or educational purposes and wants to learn the most about a specific topic, in terms of academic contents, and its trends, in the minor time possible”*
+
 
 # Interviews
 
