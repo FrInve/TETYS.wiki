@@ -1,1 +1,112 @@
-Welcome to TETYS!
+# Topics Evolution That You See
+TETYS (_Topics' Evolution That You See_) is an open-source topics explorer designed for quickly inspecting the content of large corpora of textual documents through an interactive web-based dashboard.
+
+TETYS's primary goal is making exploring trends of topics, their emergence and evolution, an easy and interactive experience.
+
+It is built on [BERTopic](https://maartengr.github.io/BERTopic/index.html) and [transformers](https://github.com/huggingface/transformers) for the extraction of the topics' information, and on [FastAPI](https://fastapi.tiangolo.com/), [Vue.js](https://vuejs.org/), and [Chart.js](https://www.chartjs.org/) for the interactive dashboard.
+
+A first prototype based on the [COVID-19 Open Research Dataset](https://allenai.org/data/cord-19) is available [here](http://gmql.eu/cortoviz). You can read the relative paper [here](https://doi.org/10.1016/j.eswa.2024.124028).
+
+## Getting Started
+The two components of TETYS, the data pipeline and the visualization dashboard, might be run independently.
+
+It is necessary to run the data pipeline with the desired corpus of documents before inspecting the topics with the dashboard.
+
+### Prerequisites
+We recommend running both components with Docker using the images available on [DockerHub](https://hub.docker.com/r/frinve/cortoviz/). Before continuing, ensure you have Docker installed on your machine. If you do not have Docker, you can download and install it from the official Docker [website](https://www.docker.com/). The minimal Docker version required is 18.03.0.
+
+We also included a `docker-compose.yaml` file that orchestrates the setup of multiple containers required for the components to function together seamlessly. Make sure Docker Compose is installed on your system. Installation instructions can be found [here](https://docs.docker.com/compose/install/).
+
+For users who prefer to run the components without Docker, please refer to the [Advanced Usage Guide]() for detailed instructions on setting up and running the system manually.
+
+#### Minimum Hardware
+Depending on the Pre-trained Language Model chosen (varying from miniLMs to Large Language Models), a suitable machine capable to load the language model in main memory and to run all the heavily-parallelized operations is necessary. For minimal operativity on small datasets (less than ten thousand documents), we suggest a minimum of 32GB of RAM and a 12-core CPU.
+
+#### Suggested Hardware
+For bigger corpora of documents (more than ten thousand documents), we suggest to run the data pipeline on machines with higher amount of RAM and server-grade CPUs.
+For reference, the data pipeline of our [CORToViz](http://gmql.eu/cortoviz) prototype, which was based on a BERT-like language model (NOT an LLM), has been run on a machine with 380GB of RAM and a 56-core Intel Xeon E5-2660 CPU for about 20 hours.
+
+For LLMs, which are supported through the [transformers](https://github.com/huggingface/transformers), we suggest to run the data pipeline on a machine with a suitable GPU for the task. For reference, we ran similar experiments using [Mistral](https://arxiv.org/abs/2310.06825)-based LLMs with an NVIDIA A100 GPU 40GB. 
+
+To host the dashboard, based on our experience, this requirement is not necessary and it is sufficient a machine with enough RAM to load the Pretrained Language Model and run the inference in CPU.
+
+
+### Preparing the data
+Before feeding your corpus of documents to the TETYS data pipeline, ensure that your dataset is structured accordingly the following requirements:
+- The dataset is in *comma-separated values* (.csv) format, with the character `','` as column delimiter.
+- The dataset file name is `input_data.csv`.
+- Columns with pieces of free text that include commas are enclosed in double caps `"`.
+- The column for which you desire to extract the topics has been renamed as `full_text`.
+- The column with the dates or timestamps, which you desire to model the topics after, has been renamed as `date` and it respects the [ISO 8601](https://it.wikipedia.org/wiki/ISO_8601) format, *E.G., YYYY-MM-DD*
+- A column `identifier` exists and provides a unique identifier for each document.
+
+Additionally, you might include these optional columns to enrich the analysis:
+- `authors`, to display the author or creator associated to each document in the dashboard.
+- `title`, the title or headline associated with each entry.
+- `rest_of_text`, with text or content apart from the title.
+
+Ensuring your dataset conforms to these guidelines is necessary to guarantee the correct ingestion and analysis of your data with the TETYS pipeline.
+For other custom preprocessing steps or more advanced transformations, refer to the "Custom Preprocessing" section in the [Advanced Usage Guide]().
+
+After cloning this repository on your machine, **place the dataset `input_data.csv` into `pipeline/data/raw`.**
+
+## Basic Usage
+### Run with docker-compose
+A `docker-compose.yaml` file for orchestrating both the data pipeline and the dashboard is available in the repository's root.
+
+1. Open a terminal inside the cloned repository
+```bash
+cd TETYS
+```
+
+2. Start the data pipeline with
+```bash
+docker-compose up -d pipeline
+```
+
+3. Wait for the data pipeline to complete the extraction of the topics.
+4. After the conclusion of the topics' extration, which is noticed by the presence of a .log file `YYYY-MM-DD-COMPLETED.log` in the `/logs` directory, start the dashboard with the following command:
+```bash
+docker-compose up -d dashboard
+```
+5. The TETYS dashboard will be available at [http://127.0.0.1:8088](http://127.0.0.1:8088).
+
+Check the [Advanced Usage Guide]() page for more configuration options, such as changing the port number or updating the [Project]()'s info.
+
+
+<!-- - Prerequisites (Python, Docker, etc.)
+- Installation instructions
+- Running the pipeline (basic usage) -->
+
+## Contributing
+
+**We welcome contributions from the community to enhance the capabilities and reach of TETYS!**
+
+Whether you're fixing bugs, adding new features, improving documentation, or optimizing performance, your input is valuable. Please ensure your contributions align with our project goals and coding standards.
+ 
+When submitting a pull request, provide a clear description of the changes and the problem they address. Additionally, include any relevant tests to verify the functionality. By contributing, you agree that your contributions will be licensed under the BSD 3-clause license, maintaining the project's commitment to open and free academic research.
+
+**Thank you for your support and collaboration!**
+
+## License, Attribution and Acknowledgements
+
+This project is released under an open-source [license](https://github.com/FrInve/TETYS/blob/main/LICENSE) and adheres to the FAIR principles of science (Findable, Accessible, Interoperable, Reusable).
+
+Topics Evolution That You See (TETYS) has been selected for funding (150K Euros) in the NGI Search 2nd Call 2023. NGI Search is within the EU programme HORIZON-CL4-2021-HUMAN-01; it has received funding from the European Union’s Horizon Europe research and innovation programme under the grant agreement n. 101069364 and it is framed under Next Generation Internet Initiative.
+
+<!-- Acknowledgements of other contributors -->
+
+## Citation
+
+Please, consider citing this work in you research as:
+```bibtex
+@inproceedings{bernasconi2024tetys,
+  title={TETYS: Towards the Next-Generation Open-Source Web Topic Explorer},
+  author={Bernasconi, Anna and Invernici, Francesco and Ceri, Stefano and others},
+  booktitle={CEUR WORKSHOP PROCEEDINGS},
+  volume={3692},
+  pages={26--33},
+  year={2024},
+  organization={CEUR-WS}
+}
+```
