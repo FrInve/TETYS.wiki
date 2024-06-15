@@ -17,7 +17,7 @@ We recommend running both components with Docker using the images available on [
 
 We also included a `docker-compose.yaml` file that orchestrates the setup of multiple containers required for the components to function together seamlessly. Make sure Docker Compose is installed on your system. Installation instructions can be found [here](https://docs.docker.com/compose/install/).
 
-For users who prefer to run the components without Docker, please refer to the [Advanced Usage Guide]() for detailed instructions on setting up and running the system manually.
+For users who prefer to run the components without Docker, please refer to the [Advanced Usage Guide](wiki/Advanced-Usage-Guide) for detailed instructions on setting up and running the system manually.
 
 #### Minimum Hardware
 Depending on the Pre-trained Language Model chosen (varying from miniLMs to Large Language Models), a suitable machine capable to load the language model in main memory and to run all the heavily-parallelized operations is necessary. For minimal operativity on small datasets (less than ten thousand documents), we suggest a minimum of 32GB of RAM and a 12-core CPU.
@@ -46,7 +46,7 @@ Additionally, you might include these optional columns to enrich the analysis:
 - `rest_of_text`, with text or content apart from the title.
 
 Ensuring your dataset conforms to these guidelines is necessary to guarantee the correct ingestion and analysis of your data with the TETYS pipeline.
-For other custom preprocessing steps or more advanced transformations, refer to the "Custom Preprocessing" section in the [Advanced Usage Guide]().
+For other custom preprocessing steps or more advanced transformations, refer to the "Custom Preprocessing" section in the [Advanced Usage Guide](wiki/Advanced-Usage-Guide).
 
 After cloning this repository on your machine, **place the dataset `input_data.csv` into `pipeline/data/raw`.**
 
@@ -71,12 +71,7 @@ docker-compose up -d dashboard
 ```
 5. The TETYS dashboard will be available at [http://127.0.0.1:8088](http://127.0.0.1:8088).
 
-Check the [Advanced Usage Guide]() page for more configuration options, such as changing the port number or updating the [Project]()'s info.
-
-
-<!-- - Prerequisites (Python, Docker, etc.)
-- Installation instructions
-- Running the pipeline (basic usage) -->
+Check the [Advanced Usage Guide](wiki/Advanced-Usage-Guide) page for more configuration options, such as changing the port number or updating the [Project]()'s info.
 
 ## Contributing
 
