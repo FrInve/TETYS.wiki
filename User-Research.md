@@ -29,7 +29,9 @@ They are a direct connection to the users’ experiences and perceptions, thus i
 
 For TETYS, 14 subjects were carefully selected to answer selected questions about their personal experiences with research tools. The interviewees were 4 students, 5 researchers, and 5 professionals, respectively. The interviews were based on 11 questions, sent by email to each of them. 
 The interviewees answered with written texts in Italian; a translation into English was made. Our purpose was to comprehend the explicit and non-explicit needs of the target users to implement a digital product that is effective, useful, and innovative. 
-In the following, we report the structure of the interviews, providing a selection of answer examples.
+In the following, we report the structure of the interviews.
+Overall, the answers given by the interviewees were very resourceful and for each category, the most significant ones were selected to later define the key findings of the phase. Some of the most interesting citations are reported below.
+
 
 | **Demographic and identifying information**                                                     |
 | ----------------------------------------------------------------------------------------------- |
@@ -114,35 +116,50 @@ _Example answers to (P3)_
 
 &mdash; 32yo female respondent
 
-
 | **Type of experience**                                                                          |
 | ----------------------------------------------------------------------------------------------- |
-| During the search, is the website experience important to you?                                  |
-| What features do you consider essential in a website for the experience to be enjoyable?        |
+| (T1) During the search, is the website experience important to you?                                  |
+| (T2) What features do you consider essential in a website for the experience to be enjoyable?        |
 
-The answers given by the interviewees were very resourceful and for each category, the most significant ones were selected to later define the key findings of the phase. Some of the most interesting citations are reported below.
+_Example answers to (T1)_
+
+> *"Yes, if a site has a confusing interface, it is more difficult to find information quickly."*
+
+&mdash; 25yo male respondent
+
+> *"Yes, is important, especially if a poor or limited experience impacts the comprehension of information."*
+
+&mdash; 36yo female respondent
+
+_Example answers to (T2)_
+
+> *"That it is fast, neat, and clean looking. Possibly without too many advertisements or pop-ups, and that it is also searchable by giving consent only to essential cookies."*
+
+&mdash; 25yo male respondent
+
+> *"Page loading speed is definitely what impacts a good experience on the site the most. Having a way to find the topic areas and quickly navigate between them in my opinion greatly enhances the experience by being able to go straight for the information of interest."*
+
+&mdash; 27yo male respondent
+
+> *"Must present the main information right away, something where I can find information through keywords would be helpful. Finally, it has to be graphically pleasing enough because if, for example, I found a website with randomly arranged text, with poor readability or whatever, I would not consult it."*
+
+&mdash; 25yo female respondent
+
+> *"Clarity and ease of use, interface that does not further strain interpretation, intuitiveness, and ease of navigation."*
+
+&mdash; 23yo female respondent
+
+> *"Clear statement of what the site intends to offer, clear understanding of the functionality available and type of interactions possible, readability of information (font and size), uncrowded page, organization and display of content that reflects the user's mindset and is not merely based on the underlying information structure(e.g., database structure), terms that are appropriate and understandable to the target audience (e.g., no acronyms, overly technical words)."*
+
+&mdash; 36yo female respondent
 
 
 
-Type of experience
 
-During the search, is the website experience important to you? 
 
-Yes, if a site has a confusing interface, it is more difficult to find information quickly. 25 M
 
-Yes, is important, especially if a poor or limited experience impacts the comprehension of information. 36 F
 
-What features do you consider essential in a website for the experience to be enjoyable?
 
-That it is fast, neat, and clean looking. Possibly without too many advertisements or pop-ups, and that it is also searchable by giving consent only to essential cookies. 25 M
-
-Page loading speed is definitely what impacts a good experience on the site the most. Having a way to find the topic areas and quickly navigate between them in my opinion greatly enhances the experience by being able to go straight for the information of interest. 27 M
-
-Must present the main information right away, something where I can find information through keywords would be helpful. Finally, it has to be graphically pleasing enough because if, for example, I found a website with randomly arranged text, with poor readability or whatever, I would not consult it. 25 F
-
-Clarity and ease of use, interface that does not further strain interpretation, intuitiveness, and ease of navigation. 23 F
-
-Clear statement of what the site intends to offer, clear understanding of the functionality available and type of interactions possible, readability of information (font and size), uncrowded page, organization and display of content that reflects the user's mindset and is not merely based on the underlying information structure(e.g., database structure), terms that are appropriate and understandable to the target audience (e.g., no acronyms, overly technical words). 36 F
 
 4. c Key findings
 
