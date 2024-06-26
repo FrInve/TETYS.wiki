@@ -28,32 +28,50 @@ They are a direct connection to the users’ experiences and perceptions, thus i
 &mdash; From **Junie Zhou**, Co-founder of Sundial (n.d. User Interviews for UX Research. User Interviews). 
 
 For TETYS, 14 subjects were carefully selected to answer selected questions about their personal experiences with research tools. The interviewees were 4 students, 5 researchers, and 5 professionals, respectively. The interviews were based on 11 questions, sent by email to each of them. 
-The interviewees answered with written texts in Italian; a translation into English was made. Our purpose was to comprehend the explicit and non-explicit needs of the target users so as to implement a digital product that is effective, useful, and innovative. After being administered a brief description of the project and its structure, the interviews were structured in the following way.
+The interviewees answered with written texts in Italian; a translation into English was made. Our purpose was to comprehend the explicit and non-explicit needs of the target users to implement a digital product that is effective, useful, and innovative. 
+In the following, we report the structure of the interviews, providing a selection of answers examples.
 
 | **Demographic and identifying information**                                                     |
 | ----------------------------------------------------------------------------------------------- |
-| Age and gender:                                                                                 |
-| Level of technological mastery on a scale of 1 to 5 (Google Chrome, Safari, Yahoo, Microsoft Bing, YouTube)|                                                                                   
-| Education level:                                                                                |
-| Profession:                                                                                     |
+| Age and gender                                                                                 |
+| Level of technological mastery on a scale of 1 to 5 (Chrome, Safari, Yahoo, Bing, YouTube...)   |                                                                                   
+| Education level                                                                                |
+| Profession                                                                                     |
 
 | **Time**                                                                                        |
 | ----------------------------------------------------------------------------------------------- |
 | How often do you need to search for specific information on a broad topic?                      |
 | Do you usually do this for professional or educational purposes? Why?                           |
 | How long does it usually take you to get the information you need?                              |
-|                                                                                                 |
-| \*\*Last Experience\*\*                                                                         |
+
+<span style="font-size:0.5em;">
+Sometimes more than I imagine before I start researching, I even do research sessions in consecutive half-day slots because I can't find satisfactory information right away. 23 F
+</span>
+
+<span style="font-size:0.5em;">
+From a few minutes to several hours...it varies a lot because you often can't find detailed information right away. 24 M
+</span>
+
+<span style="font-size:0.5em;">
+Research on a single broad topic usually does not end in a single session, but is continuous. Each session lasts an average of 10 minutes daily, may repeat several times a day, and may be completed within a couple of weeks. 36 F
+</span>
+
+
+                                                                                    
+| **Last Experience**                                                                             |
+| ----------------------------------------------------------------------------------------------- |
 | Describe the last time you needed to get as much information as possible on a very broad topic. |
 | What were the websites/tools you consulted?                                                     |
 | Was the result of the search satisfactory?                                                      |
-|                                                                                                 |
-| \*\*About the research process\*\*                                                              |
+
+| **About the research process**                                                                  |
+| ----------------------------------------------------------------------------------------------- |
 | Do you usually consult the same websites or do you change them each time?                       |
 | Is the information accurate? If the answer is no, what is missing?                              |
 | Are there any filters you would like to apply during your search? If yes, which ones?           |
-|                                                                                                 |
-| \*\*Type of experience\*\*                                                                      |
+
+| **Type of experience**                                                                          |
+| ----------------------------------------------------------------------------------------------- |
 | During the search, is the website experience important to you?                                  |
 | What features do you consider essential in a website for the experience to be enjoyable?        |
 
