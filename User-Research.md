@@ -30,19 +30,15 @@ They are a direct connection to the users’ experiences and perceptions, thus i
 For TETYS, 14 subjects were carefully selected to answer selected questions about their personal experiences with research tools. The interviewees were 4 students, 5 researchers, and 5 professionals, respectively. The interviews were based on 11 questions, sent by email to each of them. 
 The interviewees answered with written texts in Italian; a translation into English was made. Our purpose was to comprehend the explicit and non-explicit needs of the target users so as to implement a digital product that is effective, useful, and innovative. After being administered a brief description of the project and its structure, the interviews were structured in the following way.
 
-| **Demographic and identifying information**                                                 |
+| **Demographic and identifying information**                                                     |
 | ----------------------------------------------------------------------------------------------- |
 | Age and gender:                                                                                 |
-| Level of technological mastery on a scale of 1 to 5:                                            |
-| \- Google Chrome:                                                                               |
-| \- Safari:                                                                                      |
-| \- Yahoo:                                                                                       |
-| \- Microsoft Bing:                                                                              |
-| \- YouTube:                                                                                     |
+| Level of technological mastery on a scale of 1 to 5 (Google Chrome, Safari, Yahoo, Microsoft Bing, YouTube)|                                                                                   
 | Education level:                                                                                |
 | Profession:                                                                                     |
-|                                                                                                 |
-| \*\*Time\*\*                                                                                    |
+
+| **Time**                                                                                        |
+| ----------------------------------------------------------------------------------------------- |
 | How often do you need to search for specific information on a broad topic?                      |
 | Do you usually do this for professional or educational purposes? Why?                           |
 | How long does it usually take you to get the information you need?                              |
