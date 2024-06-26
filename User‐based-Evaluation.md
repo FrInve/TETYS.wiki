@@ -1,10 +1,18 @@
 # Methodology and objectives 
  
-Testing a product is essential in the design process in order to create something that truly responds to the user’s needs and meets their goals. In particular, since we are talking about a digital product, to test it with some users of the target audience, is an important responsibility of the design team so they can individuate its problems and implement it into a better version. The main purposes of the evaluation are understanding the interaction between the users and the tool, framing the difficulties found by the users and, consequently, improving the tool. To conduct the user evaluation, a running prototype of the product was developed with the front-end and back-end connected and working, so the users could freely interact with it. Finally, a group of target users was selected and then, in the analysis of the results, was divided in two groups based on the users’ professions: experts in the research or academic field and non-experts. There are different approaches to perform usability study and gain information, in this case both qualitative and quantitative data were collected.
+Testing a product is essential in the design process in order to create something that truly responds to the user’s needs and meets their goals. 
+As the development team of TETYS, we take it as our responsibility to perform iterative tests so they we can identify problems and implement solutions into plausible improved versions. 
+The main purposes of the evaluation are to understand the interaction between the users and the tool, framing the difficulties found by the users and, consequently, improving the tool. 
+
+We conducted our user evaluation on the first running prototype of the product, using the connected front-end and back-end, to let the users could freely interact with it.
+
+A set of target users was selected and, in the analysis of the results, was divided into two groups based on the users’ professions: 
+_experts_ in the research/academic field and _non-experts_. 
+There are different approaches to performing a usability study and gaining information, in this case both qualitative and quantitative data were collected.
  
 # Participants 
  
-Following the procedure advised by Jacob Nielsen, 20 users were involved in the usability study so a good amount of data could be gained, analyzed and give significant numeric results (Nielsen, J. (2012, June 3). How Many Test Users in a Usability Study?. Nielsen Norman Group).
+According to the (procedure advised by Jacob Nielsen)[https://www.nngroup.com/articles/how-many-test-users/], 20 users were involved in the usability study so a good amount of data could be gained, analyzed and give significant numeric results (Nielsen, J. (2012, June 3). How Many Test Users in a Usability Study?. Nielsen Norman Group).
  
 # Procedure
  
