@@ -60,15 +60,60 @@ _Example answers to (T3)_
                                                                                    
 | **Last Experience**                                                                             |
 | ----------------------------------------------------------------------------------------------- |
-| Describe the last time you needed to get as much information as possible on a very broad topic. |
-| What were the websites/tools you consulted?                                                     |
-| Was the result of the search satisfactory?                                                      |
+| (E1) Describe the last time you needed to get as much information as possible on a very broad topic. |
+| (E2) What were the websites/tools you consulted?                                                     |
+| (E3) Was the result of the search satisfactory?                                                      |
+
+_Example answer to (E1)_
+
+> *"The last time I did a search I used keywords related to the topic, and from there I looked for inherent things and more specific sites that might relate back to what I needed. I usually try to put the keywords in order by grade, from macro-level to the most specific level."*
+
+&mdash; 27yo male respondent
+
+_Example answers to (E3)_
+
+> *"Sufficient because I found something, particularly in the bibliography, but insufficient if I consider only websites or internet publications."*
+
+&mdash; 24yo female respondent
+
+> *"The result is often not very accurate, and I found myself having to change the search parameters many times to try to get better results."*
+
+&mdash; 24yo male respondent
 
 | **About the research process**                                                                  |
 | ----------------------------------------------------------------------------------------------- |
-| Do you usually consult the same websites or do you change them each time?                       |
-| Is the information accurate? If the answer is no, what is missing?                              |
-| Are there any filters you would like to apply during your search? If yes, which ones?           |
+| (P1) Do you usually consult the same websites or do you change them each time?                       |
+| (P2) Is the information accurate? If the answer is no, what is missing?                              |
+| (P3) Are there any filters you would like to apply during your search? If yes, which ones?           |
+
+_Example answers to (P2)_
+
+> *"Quite, but some topics may require assessing consensus among multiple sources of information. Some tools need to retrospectively filter recent information and older information, more reliable and less reliable information."*
+
+&mdash; 32yo female respondent
+
+> *"Lacks an overall view of the topic."*
+
+&mdash; 27yo male respondent
+
+> *"Usually accurate, however, I find it difficult to be able to analyze and filter the results efficiently given a large amount of data.*"
+
+&mdash; 25yo female respondent
+
+_Example answers to (P3)_
+
+> *"I wish there was a filter that could put keywords in context. Often google gives as results articles or sources that have a word that I enter in the search bar, but the word out of the specific context of the sentence in which I entered it does not have the same meaning or value."*
+
+&mdash; 23yo female respondent
+
+> *"Publication date + potential importance of article + number of citations."*
+
+&mdash; 27yo male respondent
+
+> *"Yes. Time window. Reliability/quality of information source. Target readership to which information is directed (e.g., experts vs general).*"
+
+&mdash; 32yo female respondent
+
 
 | **Type of experience**                                                                          |
 | ----------------------------------------------------------------------------------------------- |
@@ -77,45 +122,7 @@ _Example answers to (T3)_
 
 The answers given by the interviewees were very resourceful and for each category, the most significant ones were selected to later define the key findings of the phase. Some of the most interesting citations are reported below.
 
-## Time
 
-How long does it usually take you to get the information you need?
-
-Sometimes more than I imagine before I start researching, I even do research sessions in consecutive half-day slots because I can't find satisfactory information right away. 23 F
-
-From a few minutes to several hours...it varies a lot because you often can't find detailed information right away. 24 M
-
-Research on a single broad topic usually does not end in a single session, but is continuous. Each session lasts an average of 10 minutes daily, may repeat several times a day, and may be completed within a couple of weeks. 36 F
-
-## Last Experience
-
-Describe the last time you needed to get as much information as possible on a very broad topic. 
-
-The last time I did a search I used keywords related to the topic, and from there I looked for inherent things and more specific sites that might relate back to what I needed. I usually try to put the keywords in order by grade, from macro-level to the most specific level. 27 M
-
-Was the result of the search satisfactory? 
-
-Sufficient because I found something, particularly of the bibliography, but insufficient if I consider only websites or internet publications. 24 F
-
-The result is often not very accurate, and I found myself having to change the search parameters many times to try to get better results. 24 M
-
-About the research process
-
-Is the information accurate? If the answer is no, what is missing? 
-
-Quite, but some topics may require assessing consensus among multiple sources of information. Some tools need to retrospectively filter recent information and older information, more reliable and less reliable information. 32 F
-
-Lacks an overall view of the topic. 27 M
-
-Usually accurate, however, I find it difficult to be able to analyze and filter the results efficiently given the large amount of data. 25 F
-
-Are there any filters you would like to apply during your search? If yes, which ones?
-
-I wish there was a filter that could put keywords in context. Often google gives as results articles or sources that have a word that I enter in the search bar, but the word out of the specific context of the sentence in which I entered it does not have the same meaning or value. 23 F
-
-Publication date + potential importance of article + number of citations. 27 M
-
-Yes. Time window. Reliability/quality of information source. Target readership to which information is directed (e.g., experts vs general). 32 F
 
 Type of experience
 
