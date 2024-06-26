@@ -33,10 +33,10 @@ In the following, we report the structure of the interviews, providing a selecti
 
 | **Demographic and identifying information**                                                     |
 | ----------------------------------------------------------------------------------------------- |
-| Age and gender                                                                                 |
+| Age and gender                                                                                  |
 | Level of technological mastery on a scale of 1 to 5 (Chrome, Safari, Yahoo, Bing, YouTube...)   |                                                                                   
-| Education level                                                                                |
-| Profession                                                                                     |
+| Education level                                                                                 |
+| Profession                                                                                      |
 
 | **Time**                                                                                        |
 | ----------------------------------------------------------------------------------------------- |
@@ -44,10 +44,11 @@ In the following, we report the structure of the interviews, providing a selecti
 | Do you usually do this for professional or educational purposes? Why?                           |
 | How long does it usually take you to get the information you need?                              |
 
-<span style="font-size:0.5em;">
+<span style="font-size:0.2em;">
 Sometimes more than I imagine before I start researching, I even do research sessions in consecutive half-day slots because I can't find satisfactory information right away. 23 F
 </span>
 
+<br>
 <span style="font-size:0.5em;">
 From a few minutes to several hours...it varies a lot because you often can't find detailed information right away. 24 M
 </span>
