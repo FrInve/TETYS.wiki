@@ -45,11 +45,16 @@ In the following, we report the structure of the interviews, providing a selecti
 | (T3) How long does it usually take you to get the information you need?                         |
 
 _Example answers to (T3)_
-`Sometimes more than I imagine before I start researching, I even do research sessions in consecutive half-day slots because I can't find satisfactory information right away. 23 F`
 
-`From a few minutes to several hours...it varies a lot because you often can't find detailed information right away. 24 M`
+> Sometimes more than I imagine before I start researching, I even do research sessions in consecutive half-day slots because I can't find satisfactory information right away.
+&mdash; 23yo female respondent
 
-`Research on a single broad topic usually does not end in a single session, but is continuous. Each session lasts an average of 10 minutes daily, may repeat several times a day, and may be completed within a couple of weeks. 36 F`
+> From a few minutes to several hours...it varies a lot because you often can't find detailed information right away.`
+&mdash; 24yo male respondent
+
+> Research on a single broad topic usually does not end in a single session, but is continuous. Each session lasts an average of 10 minutes daily, may repeat several times a day, and may be completed within a couple of weeks.`
+&mdash; 36yo female respondent
+
 
                                                                                     
 | **Last Experience**                                                                             |
