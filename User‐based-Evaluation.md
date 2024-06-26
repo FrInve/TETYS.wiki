@@ -12,7 +12,7 @@ There are different approaches to performing a usability study and gaining infor
  
 # Participants 
  
-According to the (procedure advised by Jacob Nielsen)[https://www.nngroup.com/articles/how-many-test-users/], 20 users were involved in the usability study so a good amount of data could be gained, analyzed and give significant numeric results (Nielsen, J. (2012, June 3). How Many Test Users in a Usability Study?. Nielsen Norman Group).
+According to the [procedure advised by Jacob Nielsen](https://www.nngroup.com/articles/how-many-test-users/), 20 users were involved in the usability study so a good amount of data could be gained and analyzed to significant numeric results (Nielsen, J. (2012, June 3). How Many Test Users in a Usability Study?. Nielsen Norman Group).
  
 # Procedure
  
