@@ -174,18 +174,15 @@ Based on the information of the users that were interviewed, 3 personas have bee
 
 Simone 
  
+![Personas_Simone The Med Student](https://github.com/FrInve/TETYS/assets/11488353/535b8ba2-9792-4b3b-b92c-02bbb0199f42)
 
 Denise 
 
-
-
-
-
-
-
+![Personas_Denise The Researcher](https://github.com/FrInve/TETYS/assets/11488353/1a2da515-d415-4a44-a6d1-1d91b899a10d)
 
 Michela 
  
+![Personas_Michela The Journalist](https://github.com/FrInve/TETYS/assets/11488353/38421889-9749-44b2-917f-513eb9860c70)
 
 
 # Costumer journeys
