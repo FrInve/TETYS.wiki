@@ -189,23 +189,17 @@ Michela
 
 After building personas, the next step of the User research is creating costumer journeys. Costumer journeys consist in describing the experience a user had to go through, in order to understand their specific needs and goals applied to a real situation. In our case, the costumer journeys were created for each personas that was built, and the visualization tool chosen was a journey map. “In its most basic form, journey mapping starts by compiling a series of user goals and actions into a timeline skeleton. Next, the skeleton is fleshed out with user thoughts and emotions in order to create a narrative. Finally, that narrative is condensed into a visualization used to communicate insights that will inform design processes.” (Gibbons, S. (2017, November 5). UX Mapping Methods Compared: A Cheat Sheet. Nielsen Norman Group). The main characteristics of a journey map is that it tied to a specific product or service, so the journey described is only related to the actions connected to it. Another important point is that it reflects the user’s perspective, in fact, it includes their thoughts, emotions and mindsets. Finally, it follows a chronological order, and it is usually split into different lanes where are always present these key elements: actors, expectations/goals, journey phases, emotions, opportunities. So, starting from the characteristics of the personas, three different costumer journeys were built to pinpoint and learn from specific touchpoints that cause pain or delight during costumers’ experiences.
 
-
-
-
-
-
 Simone: he needs to find an original topic for a group project about child diseases, which is the topic of one of his subjects of the first semester of his 4th year of medicine.
   
+![Costumer Journey_Simone The Med Student](https://github.com/FrInve/TETYS/assets/11488353/a9d135cb-d61e-48f5-8020-87671152bafd)
 
 Denise: she wants to find recent trending topics, in terms of frequency of publication, about global warming, the theme she is researching at the moment.
- 
 
-
-
-
+![Costumer Journey_Denise The Researcher](https://github.com/FrInve/TETYS/assets/11488353/a652223d-d1b1-4a1f-91dd-0bdfb6b89339)
 
 Michela: she wants to find new published materials about how inclusivity is treated in corporates’ policies.
  
+![Costumer Journey_Michela The Journalist](https://github.com/FrInve/TETYS/assets/11488353/ee5f3628-583d-4976-9813-511a9c461447)
 
 
 # Problem statement
@@ -220,28 +214,25 @@ Therefore, they would like to get the information they need just by consulting o
 The whole purpose of the User research is to understand the problem we, as designers, want to solve. After writing its definition, the problem statement, it is also important to give it a visual representation. There are different User Requirements Models that can be used to describe and represent the problem, in this case a UNG Model was realized. “User requirements refer to the specific needs, expectations, and constraints of the end users or stakeholders who will interact with the software system. They outline the system’s desired functionalities, features, and characteristics from the user’s perspective. User requirements provide the foundation for designing software solutions that meet user needs and deliver a satisfactory user experience” (QAT Global. (2024, March 27). Guide to User Requirements. QAT Global). UNG stands for ‘Users Needs Goals’, and a UNG Model is a User Requirements Model where, in relation to the primary/secondary etc. users and stakeholders, the needs of the users and the goals of the system are defined. It is very important to capture and define the needs and goals avoiding any confusion between each other. In fact, the needs are usually more general and abstract, as they reflect the users’ desires, on the other hand, the goals are more concrete, they belong to the system and the users expect them to be achieved by it. Moreover, in the Model are considered other important factors such as the context of the technology: where and when it is going to be used. Finally, there are some additional conditions that must be considered to provide an authentic and truthful overview: the constrains. Constrains are factors that can’t be changed and must be captured since the very beginning of the Ideation phase (next to the User research) to stay in the right track and not miss anything that can cause unexpected problems later.
  
  
+![UNG Model](https://github.com/FrInve/TETYS/assets/11488353/e74b8b6e-09d8-4df0-82de-e291fbbac553)
+
 
 # User scenarios
 
 After having built three personas with specific needs, defined the problem to solve and differentiated the needs of the users from the goals of the system, the very last stage of the User research is based on developing the description of the user activities. In this case there will be three different paths, each one corresponding to our personas. Basically with ‘user activities’ is intended everything the user does with a technological system in order to satisfy their needs and achieve specific goals. Scenarios with tasks’ description were the chosen method to describe the interactions needed to complete a task based on the user’s actions on the system and how the system reacts. “Scenarios are stories. They are stories about people and their activities. […] Scenarios highlight goals suggested by the appearance and behavior of the system, what people try to do with the system, what procedures are adopted, not adopted, carried out successfully or erroneously, and what interpretations people make of what happens to them.” (Carroll, J.M. (2000). Interacting with Computers from Five reasons for scenario-based design. Elsevier.) Building effective scenarios is very important to realize a product that follows the users’ desires and is shaped completely to fulfill their needs. “User scenarios are generally evocative. Their purpose is to provide motivation and back stories explaining how and why they need to interact with our solutions the way they do. In so doing they’re intended to promote empathy and understanding, as well as a user focus in a technological solution, whether it’s a website, wearable device or voice assistant.” (Interaction Design Foundation - IxDF. (2016, June 3). What are User Scenarios?. Interaction Design Foundation - IxDF.). Moreover, after designing the product, the same stories of the scenarios will be used as involving examples to tell how its functionalities and structure satisfies existing needs. 
 Following these guidelines three user scenarios were built based on the characteristics and needs of our personas: Simone, Denise and Michela.
 
-
 Simone: he wants to decide which topic he will write his degree thesis in medicine about, based on the already published material.
- 
 
-
-
-
-
-
+![User Scenario_Simone, The Med Student](https://github.com/FrInve/TETYS/assets/11488353/96844ab4-8db2-4ebe-b838-dd086f4bac5c)
 
 Denise: she wants to find trustworthy data about global warming trends to add to her report so she can make a good impression at her new workplace.
  
+![User Scenario_Denise, The Researcher](https://github.com/FrInve/TETYS/assets/11488353/35d02222-dee6-4e5b-b565-81cc8b6c020d)
 
 Michela: she would like to know the most trending topics about inclusivity and society so she can propose three ideas to her boss for her next articles.
- 
 
+![User Scenario_Michela, The Journalist](https://github.com/FrInve/TETYS/assets/11488353/095ccf70-d2c9-43db-ab44-d0361a1bff70)
 
 
 
