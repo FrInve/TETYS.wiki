@@ -29,34 +29,27 @@ They are a direct connection to the users’ experiences and perceptions, thus i
 
 For TETYS, 14 subjects were carefully selected to answer selected questions about their personal experiences with research tools. The interviewees were 4 students, 5 researchers, and 5 professionals, respectively. The interviews were based on 11 questions, sent by email to each of them. 
 The interviewees answered with written texts in Italian; a translation into English was made. Our purpose was to comprehend the explicit and non-explicit needs of the target users to implement a digital product that is effective, useful, and innovative. 
-In the following, we report the structure of the interviews, providing a selection of answers examples.
+In the following, we report the structure of the interviews, providing a selection of answer examples.
 
 | **Demographic and identifying information**                                                     |
 | ----------------------------------------------------------------------------------------------- |
-| Age and gender                                                                                  |
-| Level of technological mastery on a scale of 1 to 5 (Chrome, Safari, Yahoo, Bing, YouTube...)   |                                                                                   
-| Education level                                                                                 |
-| Profession                                                                                      |
+| (D1) Age and gender                                                                                  |
+| (D2) Level of technological mastery on a scale of 1 to 5 (Chrome, Safari, Yahoo, Bing, YouTube...)   |                                                                                   
+| (D3) Education level                                                                                 |
+| (D4) Profession                                                                                      |
 
 | **Time**                                                                                        |
 | ----------------------------------------------------------------------------------------------- |
-| How often do you need to search for specific information on a broad topic?                      |
-| Do you usually do this for professional or educational purposes? Why?                           |
-| How long does it usually take you to get the information you need?                              |
+| (T1) How often do you need to search for specific information on a broad topic?                 |
+| (T2) Do you usually do this for professional or educational purposes? Why?                      |
+| (T3) How long does it usually take you to get the information you need?                         |
 
-<span style="font-size:0.2em;">
-Sometimes more than I imagine before I start researching, I even do research sessions in consecutive half-day slots because I can't find satisfactory information right away. 23 F
-</span>
+_Example answers to (T3)_
+`Sometimes more than I imagine before I start researching, I even do research sessions in consecutive half-day slots because I can't find satisfactory information right away. 23 F`
 
-<br>
-<span style="font-size:0.5em;">
-From a few minutes to several hours...it varies a lot because you often can't find detailed information right away. 24 M
-</span>
+`From a few minutes to several hours...it varies a lot because you often can't find detailed information right away. 24 M`
 
-<span style="font-size:0.5em;">
-Research on a single broad topic usually does not end in a single session, but is continuous. Each session lasts an average of 10 minutes daily, may repeat several times a day, and may be completed within a couple of weeks. 36 F
-</span>
-
+`Research on a single broad topic usually does not end in a single session, but is continuous. Each session lasts an average of 10 minutes daily, may repeat several times a day, and may be completed within a couple of weeks. 36 F`
 
                                                                                     
 | **Last Experience**                                                                             |
