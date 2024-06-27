@@ -46,7 +46,7 @@ Additionally, you might include these optional columns to enrich the analysis:
 - `rest_of_text`, with text or content apart from the title.
 
 Ensuring your dataset conforms to these guidelines is necessary to guarantee the correct ingestion and analysis of your data with the TETYS pipeline.
-For other custom preprocessing steps or more advanced transformations, refer to the "Custom Preprocessing" section in the [Advanced Usage Guide](wiki/Advanced-Usage-Guide).
+For other custom preprocessing steps or more advanced transformations, refer to the [Advanced Data Preparation](https://github.com/FrInve/TETYS/wiki/Advanced-Usage-Guide#advanced-data-preparation) section of the Usage Guide.
 
 After cloning this repository on your machine, **place the dataset `input_data.csv` into `pipeline/data/raw`.**
 
