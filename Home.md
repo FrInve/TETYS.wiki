@@ -89,6 +89,10 @@ This project is released under an open-source [license](https://github.com/FrInv
 
 Topics Evolution That You See (TETYS) has been selected for funding (150K Euros) in the NGI Search 2nd Call 2023. NGI Search is within the EU programme HORIZON-CL4-2021-HUMAN-01; it has received funding from the European Union’s Horizon Europe research and innovation programme under the grant agreement n. 101069364 and it is framed under Next Generation Internet Initiative.
 
+<img src="https://www.ngisearch.eu/download/FlamingoThemes/NGISearch2/NGISearch_logo_tag_icon.svg?rev=1.1" width="450">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" width="150">
+
 <!-- Acknowledgements of other contributors -->
 
 ## Citation
@@ -103,5 +107,16 @@ Please, consider citing this work in you research as:
   pages={26--33},
   year={2024},
   organization={CEUR-WS}
+}
+```
+```bibtex
+@article{invernici2024exploring,
+  title={Exploring the evolution of research topics during the COVID-19 pandemic},
+  author={Invernici, Francesco and Bernasconi, Anna and Ceri, Stefano},
+  journal={Expert Systems with Applications},
+  volume={252},
+  pages={124028},
+  year={2024},
+  publisher={Elsevier}
 }
 ```
