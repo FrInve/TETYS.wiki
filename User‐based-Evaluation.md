@@ -1,43 +1,169 @@
-# Methodology and objectives 
- 
-Testing a product is essential in the design process in order to create something that truly responds to the user’s needs and meets their goals. 
-As the development team of TETYS, we take it as our responsibility to perform iterative tests so they we can identify problems and implement solutions into plausible improved versions. 
-The main purposes of the evaluation are to understand the interaction between the users and the tool, framing the difficulties found by the users and, consequently, improving the tool. 
+# Evaluation Study
 
-We conducted our user evaluation on the first running prototype of the product, using the connected front-end and back-end, to let the users could freely interact with it.
+Testing a product is essential in the design process with the aim of creating a product that truly responds to the
+users'
+needs and meets their goals.
+As the development team of TETYS, we take it as our responsibility to perform iterative tests so that we can identify
+problems and implement solutions into plausible improved versions.
+The main purposes of the evaluation are to understand the interaction between the users and the tool, framing the
+difficulties found by the users and, consequently, improving the tool.
 
-A set of target users was selected and, in the analysis of the results, was divided into two groups based on the users’ professions: 
-_experts_ in the research/academic field and _non-experts_. 
-There are different approaches to performing a usability study and gaining information, in this case both qualitative and quantitative data were collected.
- 
-# Participants 
- 
-According to the [procedure advised by Jacob Nielsen](https://www.nngroup.com/articles/how-many-test-users/), 20 users were involved in the usability study so a good amount of data could be gained and analyzed to significant numeric results (Nielsen, J. (2012, June 3). How Many Test Users in a Usability Study?. Nielsen Norman Group).
- 
-# Procedure
- 
-The study was conducted with individual sessions in presence structured with an introduction of the project and a brief demo of how the tool was generally organized. Before starting the test, the users signed a privacy form to allow to be recorded while taking the tests so their reactions, comments and possible difficulties could be re-analyzed after the evaluation. At that point, a written text was handed to the users so they could read an introduction about the tool and the tasks to carry out. In the end, the users were asked to fill out a questionnaire so we could gather data to later analyze. Each user was asked to connect to the online tool with the assigned computer and perform some tasks. In the written text they were given, there was described a brief scenario so they could have a full understanding of the activities they were asked to do. The users were encouraged to carry on the activity autonomously but, if necessary, they could ask for clarifications. 
-The tasks were the following ones:
- 
-1.     Scroll the top trends of the moment and explore the A topic. Make a personalized time comparison and download the graph. 
- 
-2.     Search the keyword B and select the topics C, D, and E. Explore their trends with a time comparison. Discover the changes of the topic D.
- 
-3.     Upload a document about F and find out which topic is associated to. Explore its trends by making a time comparison and consult one of the published materials.
+Our evaluation study was carried out to validate the proposed interaction paradigm and to understand
+how effectively
+users could benefit of the tool. For this study, a running web
+front-end application was developed to provide the participants with a realistic interaction (
+see [CORToViz](http://gmql.eu/cortoviz)).
+
+CORTOViz presents a preliminary selection of features of the final TETYS platform. It works on top of
+the [CORD-19 dataset](https://www.kaggle.com/datasets/allen-institute-for-ai/CORD-19-research-challenge)
+collected during the pandemic, to date the most comprehensive
+dataset available to date about research on COVID-19 and SARS-CoV-2.
+CORToViz offers insight into the various topics that have defined the global COVID-19 crisis, their interactions, and
+temporal dynamics. Furthermore, we demonstrate the advantages of employing a statistical approach for dynamic topic
+modeling based on results from deep learning-based language models.
+
+## Participants
+
+To meet the requirements for getting statistically significant numbers (see
+the [procedure advised by Jacob Nielsen](https://www.nngroup.com/articles/how-many-test-users/), 21 users
+were involved in the usability study (mean age was 26.5). In this way, a reasonable amount of data could be collected
+and analyzed to
+significant numeric results (see [Jacob
+Nielsen. "[ How Many Test Users in a Usability Study?](https://www.nngroup.com/articles/how-many-test-users/)", June
+3rd,
+2012, Nielsen Norman Group).
+
+A set of target users was selected and, in the analysis of the results, was divided into three groups based on the
+users’
+professions:
+
+- one group of 7 students (in the communication design and computer science curricula),
+- one group of 7 researchers (with a data science background), and
+- one group of 7 professionals (working in the data analytics domain).
+
+## Procedure
+
+The study was conducted with individual sessions in presence with an introduction of the project and a brief
+demo of how the tool is generally organized.
+Each user was asked to connect to the online tool with the assigned computer and perform some tasks, as follows:
+
+```
+1. Search the keyword "common comorbidities"; visualize only the topics with Similarity score > 65%. Download the plot.
+
+2. Search the keyword 'viral infection' and select the first three topics by Similarity score. Explore their trends with
+   a time comparison: which topic was more represented just after the beginning of large-scale vaccine testing and
+   before the first variants were identified?
+
+3. Select only the least represented topic (of the shown six ones) and change the temporal resolution to weakly. What do
+   you note around the end of 2021?
+
+4. Select only the least represented topic (of the shown six ones) and perform a statistical test to check if its
+   coverage in the intervals [2023/08/30, 2021/01/31] and one year lated [2021/08/29, 2022/01/30] is significantly
+   different (with p-value<5%)
+```
+
+The users were encouraged to carry on the activity autonomously but, if necessary,
+they could ask for clarifications.
+
+The users were then asked to fill out a questionnaire so we could gather data to analyze, both with quantitative and
+qualitative questions.
+
+## Procedure
+
+Quantitative and qualitative data were collected for each participant:
+
+- As *quantitative data*, the SUS score and NASA-TLX score were collected.
+  Specifically, SUS is a psychometric tool, used to assess perceived system
+  usability ([Brooke, 1995](https://digital.ahrq.gov/sites/default/files/docs/survey/systemusabilityscale%2528sus%2529_comp%255B1%255D.pdf))(
+  [Lewis & Sauro, 2009](https://doi.org/10.1007/978-3-642-02806-9_12)).
+  NASA-TLX is used to measure the perceived workload on the participants when using the
+  system ([Hart & Staveland, 1988](https://doi.org/10.1016/S0166-4115(08)62386-9)).
+- As *qualitative data*, comments made during the interviews by each participant were annotated and analysed,
+  and systematised using inductive thematic analysis ([Braun & Clarke, 2006](https://doi.org/10.1191/1478088706qp063oa))
+  .
+
+The data was organized into three groups corresponding to the skill levels groups used to classify the participants.
+The collected data were analysed, first, with an inductive approach to extrapolate relevant insights. We then clustered
+the relevant comments into overarching themes.
+
+<!--Brooke, J. (1995). SUS: A quick and dirty usability scale. Usability Eval. Ind., 189.-->
+<!--Lewis, J. R., & Sauro, J. (2009). The Factor Structure of the System Usability Scale. In M. Kurosu (Ed.), Human Centered
+Design (pp. 94–103). Springer. https://doi.org/10.1007/978-3-642-02806-9_12-->
+<!--Hart, S. G., & Staveland, L. E. (1988). Development of NASA-TLX (Task Load Index): Results of Empirical and Theoretical Research. In P. A. Hancock & N. Meshkati (Eds.), Advances in Psychology (Vol. 52, pp. 139–183). North-Holland. https://doi.org/10.1016/S0166-4115(08)62386-9-->
+<!--Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3, 77–101. https://doi.org/10.1191/1478088706qp063oa-->
+
+## Results
+
+From the SUS questionnaire we recorded that
+the measured average SUS score was of 69.9;
+the score of the System Usability was of 72.7;
+while the score for System Learnability was 58.6.
+
+Overall, the SUS score was slightly above the average (i.e.,a score of 68) [(Sauro, 2011)](https://measuringu.com/sus/).
+Unfortunately, the system learnability needs clear improvement.
+
+Specific scores for the three groups can be appreciated in the table.
+
+<!--Sauro, J. (2011, February 11). MeasuringU: Measuring Usability with the System Usability Scale (SUS). https://measuringu.com/sus/-->
+
+![img.png](img.png)
+
+Regarding the workload measured through NASA-TLX, the value is measured on a scale from 0 to 100,
+where 0 equals to low effort, while 100 equals to excessive effort from the user.
+The average score recorded after this analysis was 37.5.
+The values for each specific scale and for each group can be observed in the table below.
+
+![img_1.png](img_1.png)
+
+The results of the thematic analysis highlighted common themes across the three skill level groups.
+All the participants considered the search tool clear and effective, while specific issues were found; the main points
+that were arisen.
+
+In terms of understandability of the process, the users found that:
+
+- the explanatory message introducing each task was too vague
+- the difficulty in distinguishing some proposed topics among each other (sometimes found too similar)
+- the scrolling of the page reduced the readability of the content
+- the visualization of the time series lines was not satisfactory
+- the choice of marking topics with numerical IDs was not user-friendly
+
+In terms of possible new features, the users suggested:
+
+- the possibility to express an entire sentence in natural language in the keyword prompt was requested
+- the addition of on-hover features to match a topic wordcloud with a time series line
+- the addition of filters to narrow down the initial selection of topics
+- the possibility to zoom in the graph
+- the possibility to compare more time intervals and different topics
+
+### Takeaways
+
+This evaluation session was focused on assessing the usability and the effectiveness of the interaction paradigm. The
+results were mostly positive as the majority of the participants found the interface quite intuitive despite having
+encountered some difficulties, confirming that the possibility of building a research topic exploration system is of
+interest.
+Regarding the tasks the main takeaways were:
+
+- **The user interaction needs improvement**
+- **More explanations and tooltips are needed to decorate the interface**
+- **The computation and visualization of wordclouds should be improved**
+- **A statistical toolbox to compare topics and intervals should be added**
 
 
-4.     Search the keyword G and select the topics H and I. Search the keyword L and select the topics M and N. Discover their trends by making a time comparison. Save the graph.
+<!--
+## Indications for evaluating the next prototype
 
+1. Scroll the top trends of the moment and explore the A topic. Make a personalized time comparison and download the
+   graph.
 
-5.     Go back to your first keyword research (B) and select the topic O. Explore the topic and make a comparison with fixed parameters. Consult two of the displayed materials.
- 
- 
-# Usability testing results
- 
-## Quantitative analysis
- 
-## Qualitative analysis
+2. Search the keyword B and select the topics C, D, and E. Explore their trends with a time comparison. Discover the
+   changes of the topic D.
 
-# Takeaways 
+3. Upload a document about F and find out which topic is associated to. Explore its trends by making a time comparison
+   and consult one of the published materials.
 
-# Expected evolution 
+4. Search the keyword G and select the topics H and I. Search the keyword L and select the topics M and N. Discover
+   their trends by making a time comparison. Save the graph.
+
+5. Go back to your first keyword research (B) and select the topic O. Explore the topic and make a comparison with fixed
+   parameters. Consult two of the displayed materials.
+-->
