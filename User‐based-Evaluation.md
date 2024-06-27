@@ -135,7 +135,7 @@ In terms of possible new features, the users suggested:
 - the possibility to zoom in the graph
 - the possibility to compare more time intervals and different topics
 
-### Takeaways
+## Takeaways
 
 This evaluation session was focused on assessing the usability and the effectiveness of the interaction paradigm. The
 results were mostly positive as the majority of the participants found the interface quite intuitive despite having
@@ -147,6 +147,9 @@ Regarding the tasks the main takeaways were:
 - **More explanations and tooltips are needed to decorate the interface**
 - **The computation and visualization of wordclouds should be improved**
 - **A statistical toolbox to compare topics and intervals should be added**
+
+All these aspects will be targeted in the future development of the TETYS project, targeting a novel and more advanced system that
+overcomes the first CORToViz prototype.
 
 
 <!--
