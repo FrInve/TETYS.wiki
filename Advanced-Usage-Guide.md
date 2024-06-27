@@ -52,7 +52,7 @@ python 1-data_cleaning.py
 ```
 Logging information about the transformations in progress and their execution time will be available in the standard output of your shell.
 
-See Section [Advanced Data Preparation]() for adapting the script to your use case.
+See Section [Advanced Data Preparation](https://github.com/FrInve/TETYS/wiki/Advanced-Usage-Guide#advanced-data-preparation) for adapting the script to your use case.
 ### Hyperparameter Optimization
 The hyperparameter optimization stage involves determining the optimal parameters for the topic model and its underlying stack of sub-models to ensure the best performance over the input dataset.
 
