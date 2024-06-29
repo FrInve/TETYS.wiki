@@ -98,6 +98,9 @@ Topics Evolution That You See (TETYS) has been selected for funding (150K Euros)
 ## Citation
 
 Please, consider citing this work in you research as:
+
+Bernasconi, A., Invernici, F., & Ceri, S. (2024). TETYS: Towards the Next-Generation Open-Source Web Topic Explorer. In CEUR WORKSHOP PROCEEDINGS (Vol. 3692, pp. 26-33). CEUR-WS. [https://ceur-ws.org/Vol-3692/paper4.pdf](https://ceur-ws.org/Vol-3692/paper4.pdf)
+
 ```bibtex
 @inproceedings{bernasconi2024tetys,
   title={TETYS: Towards the Next-Generation Open-Source Web Topic Explorer},
@@ -109,6 +112,9 @@ Please, consider citing this work in you research as:
   organization={CEUR-WS}
 }
 ```
+
+Invernici, F., Bernasconi, A., & Ceri, S. (2024). Exploring the evolution of research topics during the COVID-19 pandemic. Expert Systems with Applications, 252, 124028. [https://doi.org/10.1016/j.eswa.2024.124028](https://doi.org/10.1016/j.eswa.2024.124028)
+
 ```bibtex
 @article{invernici2024exploring,
   title={Exploring the evolution of research topics during the COVID-19 pandemic},
