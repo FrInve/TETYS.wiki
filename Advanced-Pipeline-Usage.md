@@ -1,4 +1,4 @@
-# Advanced Usage Guide
+# Advanced Pipeline Usage
 This guide covers advanced usage of the data pipeline and how to customize its components.
 
 Check the phases of data pipeline in the overview below to understand what are the options that you can configure.
