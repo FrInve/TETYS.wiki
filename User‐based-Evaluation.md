@@ -33,9 +33,7 @@ Nielsen. "[ How Many Test Users in a Usability Study?](https://www.nngroup.com/a
 3rd,
 2012, Nielsen Norman Group).
 
-A set of target users was selected and, in the analysis of the results, was divided into three groups based on the
-users’
-professions:
+A set of target users was selected (all participating in the study on a voluntary basis) and, in the analysis of the results, was divided into three groups based on the users’ professions:
 
 - one group of 7 students (in the communication design and computer science curricula),
 - one group of 7 researchers (with a data science background), and
@@ -48,17 +46,17 @@ demo of how the tool is generally organized.
 Each user was asked to connect to the online tool with the assigned computer and perform some tasks, as follows:
 
 ```
-1. Search the keyword "common comorbidities"; visualize only the topics with Similarity score > 65%. Download the plot.
+1. Search the keyword "common comorbidities"; visualize only the topics with a Similarity score > 65%. Download the plot.
 
 2. Search the keyword 'viral infection' and select the first three topics by Similarity score. Explore their trends with
    a time comparison: which topic was more represented just after the beginning of large-scale vaccine testing and
    before the first variants were identified?
 
-3. Select only the least represented topic (of the shown six ones) and change the temporal resolution to weakly. What do
+3. Select only the least represented topic (of the shown six) and change the temporal resolution to weakly. What do
    you note around the end of 2021?
 
-4. Select only the least represented topic (of the shown six ones) and perform a statistical test to check if its
-   coverage in the intervals [2023/08/30, 2021/01/31] and one year lated [2021/08/29, 2022/01/30] is significantly
+4. Select only the least represented topic (of the shown six) and perform a statistical test to check if its
+   coverage in the intervals [2023/08/30, 2021/01/31] and one year later [2021/08/29, 2022/01/30] is significantly
    different (with p-value<5%)
 ```
 
@@ -76,14 +74,13 @@ Quantitative and qualitative data were collected for each participant:
   Specifically, SUS is a psychometric tool, used to assess perceived system
   usability ([Brooke, 1995](https://digital.ahrq.gov/sites/default/files/docs/survey/systemusabilityscale%2528sus%2529_comp%255B1%255D.pdf))(
   [Lewis & Sauro, 2009](https://doi.org/10.1007/978-3-642-02806-9_12)).
-  NASA-TLX is used to measure the perceived workload on the participants when using the
+  NASA-TLX is used to measure the perceived workload of the participants when using the
   system ([Hart & Staveland, 1988](https://doi.org/10.1016/S0166-4115(08)62386-9)).
-- As *qualitative data*, comments made during the interviews by each participant were annotated and analysed,
-  and systematised using inductive thematic analysis ([Braun & Clarke, 2006](https://doi.org/10.1191/1478088706qp063oa))
-  .
+- As *qualitative data*, comments made during the interviews by each participant were annotated and analyzed,
+  and systematized using inductive thematic analysis ([Braun & Clarke, 2006](https://doi.org/10.1191/1478088706qp063oa)).
 
 The data was organized into three groups corresponding to the skill levels groups used to classify the participants.
-The collected data were analysed, first, with an inductive approach to extrapolate relevant insights. We then clustered
+The collected data were analyzed, first, with an inductive approach to extrapolate relevant insights. We then clustered
 the relevant comments into overarching themes.
 
 <!--Brooke, J. (1995). SUS: A quick and dirty usability scale. Usability Eval. Ind., 189.-->
@@ -94,13 +91,13 @@ Design (pp. 94–103). Springer. https://doi.org/10.1007/978-3-642-02806-9_12-->
 
 ## Results
 
-From the SUS questionnaire we recorded that
-the measured average SUS score was of 69.9;
-the score of the System Usability was of 72.7;
+From the SUS questionnaire, we recorded that
+the measured average SUS score was 69.9;
+the score of the System Usability was 72.7;
 while the score for System Learnability was 58.6.
 
-Overall, the SUS score was slightly above the average (i.e.,a score of 68) [(Sauro, 2011)](https://measuringu.com/sus/).
-Unfortunately, the system learnability needs clear improvement.
+Overall, the SUS score was slightly above the average (i.e., a score of 68) [(Sauro, 2011)](https://measuringu.com/sus/).
+Unfortunately, the system's learnability needs clear improvement.
 
 Specific scores for the three groups can be appreciated in the table.
 
@@ -109,20 +106,20 @@ Specific scores for the three groups can be appreciated in the table.
 ![img.png](img.png)
 
 Regarding the workload measured through NASA-TLX, the value is measured on a scale from 0 to 100,
-where 0 equals to low effort, while 100 equals to excessive effort from the user.
+where 0 equals low effort, while 100 equals excessive effort from the user.
 The average score recorded after this analysis was 37.5.
 The values for each specific scale and for each group can be observed in the table below.
 
 ![img_1.png](img_1.png)
 
-The results of the thematic analysis highlighted common themes across the three skill level groups.
+The results of the thematic analysis highlighted common themes across the three skill-level groups.
 All the participants considered the search tool clear and effective, while specific issues were found; the main points
 that were arisen.
 
 In terms of understandability of the process, the users found that:
 
 - the explanatory message introducing each task was too vague
-- the difficulty in distinguishing some proposed topics among each other (sometimes found too similar)
+- the difficulty in distinguishing some proposed topics from each other (sometimes found too similar)
 - the scrolling of the page reduced the readability of the content
 - the visualization of the time series lines was not satisfactory
 - the choice of marking topics with numerical IDs was not user-friendly
@@ -132,12 +129,12 @@ In terms of possible new features, the users suggested:
 - the possibility to express an entire sentence in natural language in the keyword prompt was requested
 - the addition of on-hover features to match a topic wordcloud with a time series line
 - the addition of filters to narrow down the initial selection of topics
-- the possibility to zoom in the graph
+- the possibility of zooming in on the graph
 - the possibility to compare more time intervals and different topics
 
 ## Takeaways
 
-This evaluation session was focused on assessing the usability and the effectiveness of the interaction paradigm. The
+This evaluation session was focused on assessing the usability and effectiveness of the interaction paradigm. The
 results were mostly positive as the majority of the participants found the interface quite intuitive despite having
 encountered some difficulties, confirming that the possibility of building a research topic exploration system is of
 interest.
@@ -161,7 +158,7 @@ overcomes the first CORToViz prototype.
 2. Search the keyword B and select the topics C, D, and E. Explore their trends with a time comparison. Discover the
    changes of the topic D.
 
-3. Upload a document about F and find out which topic is associated to. Explore its trends by making a time comparison
+3. Upload a document about F and find out which topic is associated with. Explore its trends by making a time comparison
    and consult one of the published materials.
 
 4. Search the keyword G and select the topics H and I. Search the keyword L and select the topics M and N. Discover
