@@ -5,13 +5,15 @@ TETYS's primary goal is making exploring trends of topics, their emergence and e
 
 It is built on [BERTopic](https://maartengr.github.io/BERTopic/index.html) and [transformers](https://github.com/huggingface/transformers) for the extraction of the topics' information, and on [FastAPI](https://fastapi.tiangolo.com/), [Vue.js](https://vuejs.org/), and [Chart.js](https://www.chartjs.org/) for the interactive dashboard.
 
-A first prototype based on the [COVID-19 Open Research Dataset](https://allenai.org/data/cord-19) is available [here](http://[gmql](https://geco.deib.polimi.it/cortoviz). You can read the related publication [here](https://doi.org/10.1016/j.eswa.2024.124028).
+A first prototype based on the [COVID-19 Open Research Dataset](https://allenai.org/data/cord-19) is available [here](https://geco.deib.polimi.it/cortoviz). You can read the related publication [here](https://doi.org/10.1016/j.eswa.2024.124028).
+
+Our advanced prototype, dedicated to exploring the [Sustainable Development Goals (SDGs)](https://sdgs.un.org/goals) of the United Nations is available [here](https://geco.deib.polimi.it/tetys/).
 
 ## Getting Started
-The two components of TETYS, the data pipeline and the visualization dashboard, can be run separately. It is necessary to run the data pipeline with the desired corpus of documents before inspecting the topics with the dashboard.
+The two components of TETYS, i.e., the data pipeline and the visualization dashboard, can be run separately. Before inspecting the topics with the dashboard, it is necessary to run the data pipeline with the desired corpus of documents.
 
 ### Prerequisites
-We recommend running both components with Docker using the images available on [DockerHub](https://hub.docker.com/r/frinve/cortoviz/). Before continuing, ensure you have Docker installed on your machine. If you do not have Docker, you can download and install it from the official Docker [website](https://www.docker.com/). The minimal Docker version required is 18.03.0.
+We recommend running both components with Docker using the images available on [DockerHub](https://hub.docker.com/r/frinve/cortoviz/). Before continuing, make sure Docker is installed on your machine. If you do not have Docker, you can download and install it from the official Docker [website](https://www.docker.com/). The minimal Docker version required is 18.03.0.
 
 We also included a `docker-compose.yaml` file that orchestrates the setup of multiple containers required for the components to function together seamlessly. Make sure Docker Compose is installed on your system. Installation instructions can be found [here](https://docs.docker.com/compose/install/).
 
