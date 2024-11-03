@@ -87,11 +87,13 @@ When submitting a pull request, provide a clear description of the changes and t
 
 This project is released under an open-source [license](https://github.com/FrInve/TETYS/blob/main/LICENSE) and adheres to the FAIR principles of science (Findable, Accessible, Interoperable, Reusable).
 
-Topics Evolution That You See (TETYS) has been selected for funding (150K Euros) in the NGI Search 2nd Call 2023. NGI Search is within the EU programme HORIZON-CL4-2021-HUMAN-01; it has received funding from the European Union’s Horizon Europe research and innovation programme under the grant agreement n. 101069364 and it is framed under Next Generation Internet Initiative.
+Topics Evolution That You See (TETYS) is a beneficiary of the NGI Search 2nd Call. NGI Search is within the EU programme HORIZON-CL4-2021-HUMAN-01; it has received funding from the European Union’s Horizon Europe research and innovation programme under the grant agreement n. 101069364 and it is framed under Next Generation Internet Initiative.
 
 <img src="https://www.ngisearch.eu/download/FlamingoThemes/NGISearch2/NGISearch_logo_tag_icon.svg?rev=1.1" width="450">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" width="150">
+<!--<img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" width="150">-->
+<img src="https://github.com/user-attachments/assets/a3283b38-f8d9-4ff8-965c-541229484232" width="150">
+
 
 <!-- Acknowledgements of other contributors -->
 
