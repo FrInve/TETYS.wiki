@@ -5,12 +5,10 @@ TETYS's primary goal is making exploring trends of topics, their emergence and e
 
 It is built on [BERTopic](https://maartengr.github.io/BERTopic/index.html) and [transformers](https://github.com/huggingface/transformers) for the extraction of the topics' information, and on [FastAPI](https://fastapi.tiangolo.com/), [Vue.js](https://vuejs.org/), and [Chart.js](https://www.chartjs.org/) for the interactive dashboard.
 
-A first prototype based on the [COVID-19 Open Research Dataset](https://allenai.org/data/cord-19) is available [here](http://gmql.eu/cortoviz). You can read the relative paper [here](https://doi.org/10.1016/j.eswa.2024.124028).
+A first prototype based on the [COVID-19 Open Research Dataset](https://allenai.org/data/cord-19) is available [here](http://[gmql](https://geco.deib.polimi.it/cortoviz). You can read the related publication [here](https://doi.org/10.1016/j.eswa.2024.124028).
 
 ## Getting Started
-The two components of TETYS, the data pipeline and the visualization dashboard, might be run independently.
-
-It is necessary to run the data pipeline with the desired corpus of documents before inspecting the topics with the dashboard.
+The two components of TETYS, the data pipeline and the visualization dashboard, can be run separately. It is necessary to run the data pipeline with the desired corpus of documents before inspecting the topics with the dashboard.
 
 ### Prerequisites
 We recommend running both components with Docker using the images available on [DockerHub](https://hub.docker.com/r/frinve/cortoviz/). Before continuing, ensure you have Docker installed on your machine. If you do not have Docker, you can download and install it from the official Docker [website](https://www.docker.com/). The minimal Docker version required is 18.03.0.
@@ -20,19 +18,19 @@ We also included a `docker-compose.yaml` file that orchestrates the setup of mul
 For users who prefer to run the components without Docker, please refer to the [Advanced Usage Guide](wiki/Advanced-Usage-Guide) for detailed instructions on setting up and running the system manually.
 
 #### Minimum Hardware
-Depending on the Pre-trained Language Model chosen (varying from miniLMs to Large Language Models), a suitable machine capable to load the language model in main memory and to run all the heavily-parallelized operations is necessary. For minimal operativity on small datasets (less than ten thousand documents), we suggest a minimum of 32GB of RAM and a 12-core CPU.
+Depending on the Pre-trained Language Model chosen (varying from miniLMs to Large Language Models), a suitable machine capable of loading the language model in main memory and running all the heavily-parallelized operations is necessary. For minimal operativity on small datasets (less than ten thousand documents), we suggest a minimum of 32GB of RAM and a 12-core CPU.
 
 #### Suggested Hardware
-For bigger corpora of documents (more than ten thousand documents), we suggest to run the data pipeline on machines with higher amount of RAM and server-grade CPUs.
+For bigger corpora of documents (more than ten thousand documents), we suggest running the data pipeline on machines with higher amounts of RAM and server-grade CPUs.
 For reference, the data pipeline of our [CORToViz](http://gmql.eu/cortoviz) prototype, which was based on a BERT-like language model (NOT an LLM), has been run on a machine with 380GB of RAM and a 56-core Intel Xeon E5-2660 CPU for about 20 hours.
 
-For LLMs, which are supported through the [transformers](https://github.com/huggingface/transformers), we suggest to run the data pipeline on a machine with a suitable GPU for the task. For reference, we ran similar experiments using [Mistral](https://arxiv.org/abs/2310.06825)-based LLMs with an NVIDIA A100 GPU 40GB. 
+For LLMs, which are supported through the [transformers](https://github.com/huggingface/transformers), we suggest running the data pipeline on a machine with a suitable GPU for the task. For reference, we ran similar experiments using [Mistral](https://arxiv.org/abs/2310.06825)-based LLMs with an NVIDIA A100 GPU 40GB. 
 
-To host the dashboard, based on our experience, this requirement is not necessary and it is sufficient a machine with enough RAM to load the Pretrained Language Model and run the inference in CPU.
+To host the dashboard, based on our experience, this requirement is not necessary and it is sufficient to use a machine with enough RAM to load the Pretrained Language Model and run the inference in CPU.
 
 
 ### Preparing the data
-Before feeding your corpus of documents to the TETYS data pipeline, ensure that your dataset is structured accordingly the following requirements:
+Before feeding your corpus of documents to the TETYS data pipeline, ensure that your dataset is structured according to the following requirements:
 - The dataset is in *comma-separated values* (.csv) format, with the character `','` as column delimiter.
 - The dataset file name is `input_data.csv`.
 - Columns with pieces of free text that include commas are enclosed in double caps `"`.
@@ -41,7 +39,7 @@ Before feeding your corpus of documents to the TETYS data pipeline, ensure that 
 - A column `identifier` exists and provides a unique identifier for each document.
 
 Additionally, you might include these optional columns to enrich the analysis:
-- `authors`, to display the author or creator associated to each document in the dashboard.
+- `authors`, to display the author or creator associated with each document in the dashboard.
 - `title`, the title or headline associated with each entry.
 - `rest_of_text`, with text or content apart from the title.
 
@@ -65,7 +63,7 @@ docker-compose up -d pipeline
 ```
 
 3. Wait for the data pipeline to complete the extraction of the topics.
-4. After the conclusion of the topics' extration, which is noticed by the presence of a .log file `YYYY-MM-DD-COMPLETED.log` in the `/logs` directory, start the dashboard with the following command:
+4. After the conclusion of the topics' extraction, which is noticed by the presence of a .log file `YYYY-MM-DD-COMPLETED.log` in the `/logs` directory, start the dashboard with the following command:
 ```bash
 docker-compose up -d dashboard
 ```
@@ -77,7 +75,7 @@ Check the [Advanced Usage Guide](wiki/Advanced-Usage-Guide) page for more config
 
 **We welcome contributions from the community to enhance the capabilities and reach of TETYS!**
 
-Whether you're fixing bugs, adding new features, improving documentation, or optimizing performance, your input is valuable. Please ensure your contributions align with our project goals and coding standards.
+Whether you are fixing bugs, adding new features, improving documentation, or optimizing performance, your input is valuable. Please ensure your contributions align with our project goals and coding standards.
  
 When submitting a pull request, provide a clear description of the changes and the problem they address. Additionally, include any relevant tests to verify the functionality. By contributing, you agree that your contributions will be licensed under the BSD 3-clause license, maintaining the project's commitment to open and free academic research.
 
@@ -97,7 +95,7 @@ Topics Evolution That You See (TETYS) has been selected for funding (150K Euros)
 
 ## Citation
 
-Please, consider citing this work in you research as:
+Please, consider citing this work in your research as:
 
 Bernasconi, A., Invernici, F., & Ceri, S. (2024). TETYS: Towards the Next-Generation Open-Source Web Topic Explorer. In CEUR WORKSHOP PROCEEDINGS (Vol. 3692, pp. 26-33). CEUR-WS. [https://ceur-ws.org/Vol-3692/paper4.pdf](https://ceur-ws.org/Vol-3692/paper4.pdf)
 
