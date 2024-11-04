@@ -3,7 +3,7 @@ TETYS (_Topics' Evolution That You See_) is an open-source topics explorer desig
 
 TETYS's primary goal is making exploring trends of topics, their emergence and evolution, an easy and interactive experience.
 
-It is built on [BERTopic](https://maartengr.github.io/BERTopic/index.html) and [transformers](https://github.com/huggingface/transformers) for the extraction of the topics' information, and on [FastAPI](https://fastapi.tiangolo.com/), [Vue.js](https://vuejs.org/), and [Chart.js](https://www.chartjs.org/) for the interactive dashboard.
+It is built on [BERTopic](https://maartengr.github.io/BERTopic/index.html) and [transformers](https://github.com/huggingface/transformers) for the extraction of the topics' information, and on [FastAPI](https://fastapi.tiangolo.com/), [Angularjs](https://angularjs.org/), and [Chart.js](https://www.chartjs.org/) for the interactive dashboard.
 
 A first prototype based on the [COVID-19 Open Research Dataset](https://allenai.org/data/cord-19) is available [here](https://geco.deib.polimi.it/cortoviz). You can read the related publication [here](https://doi.org/10.1016/j.eswa.2024.124028).
 
