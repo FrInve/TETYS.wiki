@@ -105,6 +105,18 @@ Topics Evolution That You See (TETYS) is a beneficiary of the NGI Search 2nd Cal
 
 Please, consider citing this work in your research as:
 
+Invernici, F., Curati, F., Jakomov, J., Samavi, A., & Bernasconi, A. (2024). Capturing research literature attitude towards Sustainable Development Goals: an LLM-based topic modeling approach. 
+arXiv preprint arXiv:2411.02943. [https://arxiv.org/abs/2411.02943](https://arxiv.org/abs/2411.02943)
+
+```bibtex
+@article{invernici2024capturing,
+  title={Capturing research literature attitude towards Sustainable Development Goals: an LLM-based topic modeling approach},
+  author={Invernici, Francesco and Curati, Francesca and Jakimov, Jelena and Samavi, Amirhossein and Bernasconi, Anna},
+  journal={arXiv preprint arXiv:2411.02943},
+  year={2024}
+}
+```
+
 Bernasconi, A., Invernici, F., & Ceri, S. (2024). TETYS: Towards the Next-Generation Open-Source Web Topic Explorer. In CEUR WORKSHOP PROCEEDINGS (Vol. 3692, pp. 26-33). CEUR-WS. [https://ceur-ws.org/Vol-3692/paper4.pdf](https://ceur-ws.org/Vol-3692/paper4.pdf)
 
 ```bibtex
