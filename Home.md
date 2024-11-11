@@ -1,5 +1,5 @@
 # Topics Evolution That You See
-TETYS (_Topics' Evolution That You See_) is an open-source topics explorer designed for quickly inspecting the content of large corpora of textual documents through an interactive web-based dashboard.
+TETYS (_Topics' Evolution That You See_) is an open-source topics explorer designed to quickly inspect the content of large corpora of textual documents through an interactive web-based dashboard.
 
 TETYS's primary goal is making exploring trends of topics, their emergence and evolution, an easy and interactive experience.
 
@@ -7,7 +7,7 @@ It is built on [BERTopic](https://maartengr.github.io/BERTopic/index.html) and [
 
 A first prototype based on the [COVID-19 Open Research Dataset](https://allenai.org/data/cord-19) is available [here](https://geco.deib.polimi.it/cortoviz). You can read the related publication [here](https://doi.org/10.1016/j.eswa.2024.124028).
 
-Our advanced prototype, dedicated to exploring the [Sustainable Development Goals (SDGs)](https://sdgs.un.org/goals) of the United Nations is available [here](https://geco.deib.polimi.it/tetys/).
+Our advanced prototype, dedicated to exploring the [Sustainable Development Goals (SDGs)](https://sdgs.un.org/goals) of the United Nations is currently under preparation.
 
 ## Getting Started
 The two components of TETYS, i.e., the data pipeline and the visualization dashboard, can be run separately. Before inspecting the topics with the dashboard, it is necessary to run the data pipeline with the desired corpus of documents.
